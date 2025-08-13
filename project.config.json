@@ -1,0 +1,15 @@
+{
+  "description": "绘本工坊 - 微信小程序项目",
+  "miniprogramRoot": "/",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "storybook-studio",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "condition": {}
+}

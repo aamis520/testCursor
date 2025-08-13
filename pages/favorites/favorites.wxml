@@ -1,0 +1,10 @@
+<top-bar title="收藏" showBack="{{true}}" showSettings="{{false}}" bind:back="onBack" />
+
+<scroll-view class="page" scroll-y>
+  <view class="section">
+    <view class="empty" wx:if="{{items.length === 0}}">暂无收藏，去首页挑选喜欢的故事吧～</view>
+    <view class="item shadow-sm" wx:for="{{items}}" wx:key="id">{{item.title}}</view>
+  </view>
+</scroll-view>
+
+<bottom-nav active="favorites" bind:change="onNavChange" />

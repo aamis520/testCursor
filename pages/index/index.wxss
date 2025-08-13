@@ -1,0 +1,15 @@
+.page { min-height: 100vh; padding-bottom: 220rpx; }
+
+.placeholder-card {
+  margin: 24rpx; border-radius: 24rpx; background: linear-gradient(180deg,#0f172a,#1e293b);
+  height: 400rpx; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center;
+}
+.moon { width: 180rpx; height: 180rpx; border-radius: 50%; background: radial-gradient(#fff8dd,#ffe8b3 60%, #caa46f 61%);
+  box-shadow: 0 0 40rpx 0 rgba(255,245,200,.6), 0 0 120rpx rgba(255,245,200,.4) inset; }
+.hint { position: absolute; bottom: 24rpx; color: #fff; opacity: .8; font-size: 24rpx; }
+
+.composer { position: fixed; left: 0; right: 0; bottom: 140rpx; padding: 16rpx 24rpx; }
+.input-wrap { background: #fff; border-radius: 999rpx; padding: 16rpx 20rpx; display: flex; align-items: center; gap: 16rpx; }
+.input { flex: 1; padding: 10rpx 8rpx; font-size: 28rpx; }
+.placeholder { color: #b4a89a; }
+.mic { width: 88rpx; height: 88rpx; border-radius: 50%; background: #F58243; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 40rpx; }

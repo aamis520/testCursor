@@ -1,0 +1,6 @@
+<view class="card shadow-sm" catchtap="onTap">
+  <image class="cover" src="{{image}}" mode="aspectFill"></image>
+  <view class="content">
+    <text class="desc">{{text}}</text>
+  </view>
+</view>

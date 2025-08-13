@@ -1,0 +1,12 @@
+<top-bar title="历史" showBack="{{true}}" showSettings="{{false}}" bind:back="onBack" />
+
+<scroll-view class="page" scroll-y>
+  <view class="section">
+    <view class="item shadow-sm" wx:for="{{items}}" wx:key="id">
+      <text class="title">{{item.title}}</text>
+      <text class="time text-muted">{{item.time}}</text>
+    </view>
+  </view>
+</scroll-view>
+
+<bottom-nav active="history" bind:change="onNavChange" />
