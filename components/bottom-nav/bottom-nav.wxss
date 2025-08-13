@@ -1,0 +1,10 @@
+.bottom-nav {
+  position: fixed; left: 0; right: 0; bottom: 0;
+  background: var(--brand-bg);
+  display: flex; justify-content: space-around; align-items: center;
+  height: 120rpx; z-index: 999;
+}
+.item { color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6rpx; }
+.item .icon { font-size: 42rpx; line-height: 1; }
+.item .label { font-size: 24rpx; }
+.item.active .label { font-weight: 700; }

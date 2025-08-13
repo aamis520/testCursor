@@ -1,0 +1,7 @@
+<view class="top-bar" style="background: {{backgroundColor}}; padding-top: {{statusBarHeight}}px;">
+  <view class="top-bar-inner">
+    <view class="icon left" wx:if="{{showBack}}" catchtap="onBackTap">←</view>
+    <text class="title">{{title}}</text>
+    <view class="icon right" wx:if="{{showSettings}}" catchtap="onSettingsTap">⚙</view>
+  </view>
+</view>

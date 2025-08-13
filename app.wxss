@@ -1,0 +1,15 @@
+page { background: #F7F2EC; color: #2E2B27; }
+
+:root {
+  --brand-bg: #D7AE7B; /* 顶部、底部米棕色 */
+  --card-bg: #FFFFFF;
+  --ink: #2E2B27;
+  --muted: #7A6B5A;
+  --radius-lg: 16rpx;
+}
+
+.text-title { font-size: 36rpx; font-weight: 700; }
+.text-muted { color: var(--muted); }
+.shadow-sm { box-shadow: 0 6rpx 24rpx rgba(0,0,0,0.08); }
+
+.safe-bottom { padding-bottom: constant(safe-area-inset-bottom); padding-bottom: env(safe-area-inset-bottom); }

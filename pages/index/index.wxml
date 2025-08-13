@@ -1,0 +1,19 @@
+<top-bar title="绘本工坊" showBack="{{false}}" showSettings="{{true}}" bind:back="onBack" bind:settings="onSettings" />
+
+<scroll-view class="page" scroll-y>
+  <story-card image="{{sampleImage}}" text="{{sampleText}}" bind:tap="onStoryTap" />
+
+  <view class="placeholder-card shadow-sm">
+    <view class="moon"></view>
+    <text class="hint">在此处展示下一幅插画预览</text>
+  </view>
+</scroll-view>
+
+<view class="composer safe-bottom">
+  <view class="input-wrap shadow-sm">
+    <input class="input" placeholder="输入故事主题或角色..." placeholder-class="placeholder" value="{{inputValue}}" bindinput="onInput" confirm-type="done" bindconfirm="onSubmit" />
+    <view class="mic" catchtap="onMicTap">🎤</view>
+  </view>
+</view>
+
+<bottom-nav active="home" bind:change="onNavChange" />
